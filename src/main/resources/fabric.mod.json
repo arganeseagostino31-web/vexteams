@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vexteams",
+  "version": "${version}",
+  "name": "VexTeams",
+  "description": "Estensione per VexBot: team personali per i giocatori non-op (max 50 bot), onboarding nome/colore, GUI kit con limiti admin.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": { "main": [ "dev.vexteams.VexTeamsMod" ] },
+  "mixins": [ "vexteams.mixins.json" ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*",
+    "vexbot": ">=3.3.16"
+  }
+}
